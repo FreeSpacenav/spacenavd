@@ -113,6 +113,59 @@ static struct keymap_entry keymap[] = {
 	{0xff53, KEY_RIGHT},		/* XK_Right */
 	{0xff54, KEY_DOWN},			/* XK_Down */
 
+	/* Extra function keys */
+	{0xffca, KEY_F13},			/* XK_F13 */
+	{0xffcb, KEY_F14},			/* XK_F14 */
+	{0xffcc, KEY_F15},			/* XK_F15 */
+	{0xffcd, KEY_F16},			/* XK_F16 */
+	{0xffce, KEY_F17},			/* XK_F17 */
+	{0xffcf, KEY_F18},			/* XK_F18 */
+	{0xffd0, KEY_F19},			/* XK_F19 */
+	{0xffd1, KEY_F20},			/* XK_F20 */
+	{0xffd2, KEY_F21},			/* XK_F21 */
+	{0xffd3, KEY_F22},			/* XK_F22 */
+	{0xffd4, KEY_F23},			/* XK_F23 */
+	{0xffd5, KEY_F24},			/* XK_F24 */
+
+	/* Keypad (numlock on) */
+	{0xffb0, KEY_KP0},			/* XK_KP_0 */
+	{0xffb1, KEY_KP1},			/* XK_KP_1 */
+	{0xffb2, KEY_KP2},			/* XK_KP_2 */
+	{0xffb3, KEY_KP3},			/* XK_KP_3 */
+	{0xffb4, KEY_KP4},			/* XK_KP_4 */
+	{0xffb5, KEY_KP5},			/* XK_KP_5 */
+	{0xffb6, KEY_KP6},			/* XK_KP_6 */
+	{0xffb7, KEY_KP7},			/* XK_KP_7 */
+	{0xffb8, KEY_KP8},			/* XK_KP_8 */
+	{0xffb9, KEY_KP9},			/* XK_KP_9 */
+	{0xffae, KEY_KPDOT},		/* XK_KP_Decimal */
+	{0xffaa, KEY_KPASTERISK},	/* XK_KP_Multiply */
+	{0xffab, KEY_KPPLUS},		/* XK_KP_Add */
+	{0xffad, KEY_KPMINUS},		/* XK_KP_Subtract */
+	{0xffaf, KEY_KPSLASH},		/* XK_KP_Divide */
+	{0xffbd, KEY_KPEQUAL},		/* XK_KP_Equal */
+	{0xff8d, KEY_KPENTER},		/* XK_KP_Enter */
+
+	/* Keypad (numlock off) - same physical keys */
+	{0xff95, KEY_KP7},			/* XK_KP_Home */
+	{0xff96, KEY_KP4},			/* XK_KP_Left */
+	{0xff97, KEY_KP8},			/* XK_KP_Up */
+	{0xff98, KEY_KP6},			/* XK_KP_Right */
+	{0xff99, KEY_KP2},			/* XK_KP_Down */
+	{0xff9a, KEY_KP9},			/* XK_KP_Page_Up */
+	{0xff9b, KEY_KP3},			/* XK_KP_Page_Down */
+	{0xff9c, KEY_KP1},			/* XK_KP_End */
+	{0xff9d, KEY_KP5},			/* XK_KP_Begin */
+	{0xff9e, KEY_KP0},			/* XK_KP_Insert */
+	{0xff9f, KEY_KPDOT},		/* XK_KP_Delete */
+
+	/* Misc keys */
+	{0xff7f, KEY_NUMLOCK},		/* XK_Num_Lock */
+	{0xff14, KEY_SCROLLLOCK},	/* XK_Scroll_Lock */
+	{0xff13, KEY_PAUSE},		/* XK_Pause */
+	{0xff61, KEY_SYSRQ},		/* XK_Print */
+	{0xff67, KEY_COMPOSE},		/* XK_Menu */
+
 	/* Punctuation and symbols */
 	{0x0027, KEY_APOSTROPHE},	/* XK_apostrophe ' */
 	{0x002c, KEY_COMMA},		/* XK_comma , */
