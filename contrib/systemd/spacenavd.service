@@ -76,9 +76,6 @@ ProtectControlGroups=yes
 # Hide other processes' /proc entries (requires kernel ≥ 5.8).
 ProtectProc=invisible
 
-# Only expose /proc entries belonging to this service's own PID namespace.
-ProcSubset=pid
-
 # ── Privilege restrictions ───────────────────────────────────────────────────
 # spacenavd starts as root in order to open /dev/input/eventN (requires
 # CAP_DAC_OVERRIDE if the device node is root-only, or membership in the
